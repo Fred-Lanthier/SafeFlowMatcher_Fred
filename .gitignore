@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+docs/
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+logs/
+etc/
+imgs/
+wandb/
+analy_*
+trajectory_segments.png
+
+# Model checkpoints
+*.pkl
+*.pt
+*.pth
+*.ckpt
+
+# MuJoCo
+*.key
+mjkey.txt
+gym/
+mujoco-py/
+
+# Misc
+.hypothesis/
+remove_module_from_key.py
+
+# Generated outputs
+_garbage/
+*.xlsx
+*.csv
+*.pdf
+*.png
+
+# But allow project page assets
+!docs/static/images/*.png
+!docs/static/videos/*.mp4
+!docs/static/videos/*.gif
